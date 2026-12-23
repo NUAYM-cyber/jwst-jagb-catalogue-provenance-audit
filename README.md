@@ -1,7 +1,9 @@
 # JWST JAGB Catalogue Provenance and Selection Audit
 
-**Release:** 0.1.0 (18 December 2026)  
+**Release:** 0.1.0 (18 December 2026)
 **Scientific scope:** Track A catalogue-conditional audit. This repository does not report an H₀ posterior or a new H₀ measurement.
+
+> **Start here if you are new to this project.** This is repository 1 of 3 in a staged JWST JAGB series: (1) catalogue provenance and selection audit — this repo; (2) [bounded prior sensitivity](https://github.com/NUAYM-cyber/jwst-jagb-prior-sensitivity); (3) [anchor validation and H₀ gate](https://github.com/NUAYM-cyber/jwst-jagb-anchor-validation). Each repository is self-contained. If you want to continue the research, read [`NEXT_STEPS.md`](NEXT_STEPS.md) after this README.
 
 ## Purpose
 
@@ -24,6 +26,7 @@ The audited GO-1685 JAGB subset is a fixed named set: NGC 4258 (maser anchor) an
 - `results/`: machine-readable audit results and the host summary table.
 - `docs/`: scope decision, host-selection flow, and the distinction between published AST summaries and raw files available for independent reanalysis.
 - `environment/` and `requirements.txt`: the recorded software environment for the audit scripts.
+- [`NEXT_STEPS.md`](NEXT_STEPS.md): what is missing, in what order to obtain it, and how to continue the research.
 
 Temporary smoke logs, Python bytecode, raw JWST FITS products, and NetCDF posterior traces are not part of this release.
 
@@ -43,7 +46,7 @@ python src/stage7_completeness_audit.py
 python src/stage8_host_selection.py
 ```
 
-The scripts read the included catalogues and audit inputs, then write `results/completeness_audit.json`, `results/host_selection_summary.csv`, and the corresponding selection memo. They do not fit an H₀ model, run a DOLPHOT artificial-star campaign, or create a completeness curve. Check the source and local SHA-256 values before comparing a rerun; do not treat successful script execution as scientific validation.
+The scripts read the included catalogues and audit inputs, then write `results/completeness_audit.json`, `results/host_selection_summary.csv`, and the corresponding selection memo. They do not fit an H₀ model, run a DOLPHOT artificial-star campaign, or create a completeness curve. Check the source and local SHA-256 values before comparing a rerun; do not treat successful script execution as scientific validation. Note that the Stage 7 script rewrites `docs/selection_decision_memo.md`; check `git diff` after a rerun and keep any changes deliberate.
 
 ## Citation and rights
 
