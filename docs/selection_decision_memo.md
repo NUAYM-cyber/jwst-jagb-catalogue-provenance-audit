@@ -1,0 +1,13 @@
+# Stage 7 scope decision: Track A catalogue pilot
+
+**Decision:** retain Track A for this release. The permitted scope is a catalogue-conditional prior and luminosity-function sensitivity analysis; this audit does not establish an empirically selection-corrected population result.
+
+The GO-1685 Zenodo v1 catalogue contains 706,960 rows with `Galaxy`, `F150W`, and `F277W`. The source record describes foreground-extinction and crowding-bias corrections. The file does not include source positions or IDs, per-star uncertainties or quality metrics, parent detections, or artificial-star input/recovery rows. The GO-1995 CCHP Zenodo v4 catalogues contain coordinates, galactocentric radius, F115W, and one long-wavelength magnitude, but not the raw AST recovery package required here.
+
+This conclusion is limited to the checked catalogue deposits, linked repositories, and sampled MAST inventory. It is **not** a claim that no empirical AST work has been published. Li et al. (2024) report AST methods and field summaries for GO-1685, and Li et al. (2025) publish completeness maps for their analyzed sample, including some relevant JWST observations. The distinction and source references are documented in [`public_ast_and_host_selection_evidence.md`](public_ast_and_host_selection_evidence.md). The full machine-readable injection and recovery records, including non-recoveries and cut outcomes, were not found in the checked public deposits; the published summaries do not provide the complete, uniformly covered package required to reconstruct the proposed field-, color-, and position-matched surface.
+
+The local sampled MAST product inventory contains calibrated JWST products and catalogues but no identified DOLPHOT AST table or matched input/recovery list. Image availability is not equivalent to the original reduction's injection/recovery outputs. No multi-gigabyte FITS files were downloaded and no new DOLPHOT run was performed for this audit.
+
+No completeness function `C(m,c,r)` is estimated from the selected JAGB stars or extrapolated. Track B therefore does not pass. Model D cannot be described as empirically selection-aware; under Track A it is only conditional sensitivity under the fixed released cuts. CCHP spatial/radial summaries remain descriptive and separate from GO-1685.
+
+The inference is conditional on the published named targets and catalogue cuts. The complete host-candidate selection frame and host-level targeting decisions were not found in the checked public records. The project-level status remains `NO_GO_TRACK_A` for a selection-aware H₀ likelihood; this release contains no H₀ posterior. See `results/completeness_audit.json` for the catalogue-level machine-readable audit.

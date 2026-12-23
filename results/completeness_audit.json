@@ -1,0 +1,433 @@
+{
+  "scope_gate": "TRACK_A_CATALOGUE_PILOT",
+  "ast_empirically_available": true,
+  "track_b_pass": false,
+  "reason": "The checked Zenodo catalogue deposits and sampled MAST inventory do not provide the full machine-readable AST injection/recovery package and matched parent-source records needed for this analysis. Published AST-derived summaries/maps exist for subsets, but do not establish full-sample, cut-matched completeness or a host-selection function.",
+  "go1685": {
+    "record": "Zenodo 10666761 v1",
+    "rows": 706960,
+    "columns": [
+      "Galaxy",
+      "F150W",
+      "F277W"
+    ],
+    "candidate_ast_or_source_fields": [],
+    "parent_source_list_present": false,
+    "per_star_error_or_quality_metrics_present": false,
+    "known_release_schema": [
+      "Galaxy",
+      "F150W",
+      "F277W"
+    ]
+  },
+  "cchp_zenodo_15121835_v4": {
+    "catalogues": [
+      {
+        "file": "m101.csv",
+        "columns": [
+          "RA",
+          "DEC",
+          "RGC",
+          "F115W",
+          "F444W"
+        ],
+        "rows": 9019
+      },
+      {
+        "file": "n1365.csv",
+        "columns": [
+          "RA",
+          "DEC",
+          "RGC",
+          "F115W",
+          "F356W"
+        ],
+        "rows": 7298
+      },
+      {
+        "file": "n2442.csv",
+        "columns": [
+          "RA",
+          "DEC",
+          "RGC",
+          "F115W",
+          "F356W"
+        ],
+        "rows": 8209
+      },
+      {
+        "file": "n3972.csv",
+        "columns": [
+          "RA",
+          "DEC",
+          "RGC",
+          "F115W",
+          "F356W"
+        ],
+        "rows": 2044
+      },
+      {
+        "file": "n4038.csv",
+        "columns": [
+          "RA",
+          "DEC",
+          "RGC",
+          "F115W",
+          "F356W"
+        ],
+        "rows": 4521
+      },
+      {
+        "file": "n4258.csv",
+        "columns": [
+          "RA",
+          "DEC",
+          "RGC",
+          "F115W",
+          "F356W",
+          "F444W"
+        ],
+        "rows": 131005
+      },
+      {
+        "file": "n4424.csv",
+        "columns": [
+          "RA",
+          "DEC",
+          "RGC",
+          "F115W",
+          "F356W"
+        ],
+        "rows": 1750
+      },
+      {
+        "file": "n4536.csv",
+        "columns": [
+          "RA",
+          "DEC",
+          "RGC",
+          "F115W",
+          "F444W"
+        ],
+        "rows": 4693
+      },
+      {
+        "file": "n4639.csv",
+        "columns": [
+          "RA",
+          "DEC",
+          "RGC",
+          "F115W",
+          "F356W"
+        ],
+        "rows": 3153
+      },
+      {
+        "file": "n5643.csv",
+        "columns": [
+          "RA",
+          "DEC",
+          "RGC",
+          "F115W",
+          "F356W"
+        ],
+        "rows": 8340
+      },
+      {
+        "file": "n7250.csv",
+        "columns": [
+          "RA",
+          "DEC",
+          "RGC",
+          "F115W",
+          "F444W"
+        ],
+        "rows": 3511
+      }
+    ],
+    "candidate_recovery_fields": [],
+    "parent_source_list_present": false,
+    "per_star_error_or_quality_metrics_present": false
+  },
+  "mast_inventory_sampled_product_rows": [
+    {
+      "productSubGroupDescription": "ANNNN_CRF",
+      "productType": "SCIENCE",
+      "n_files": 32,
+      "total_mb": 3590.00244140625,
+      "program": "GO-1685 (SH0ES)",
+      "sample_obsid": 152058280,
+      "sample_target": "N1559",
+      "sample_filter": "F090W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "ASN",
+      "productType": "INFO",
+      "n_files": 33,
+      "total_mb": 0.06484603881835938,
+      "program": "GO-1685 (SH0ES)",
+      "sample_obsid": 152058280,
+      "sample_target": "N1559",
+      "sample_filter": "F090W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "CAL",
+      "productType": "SCIENCE",
+      "n_files": 32,
+      "total_mb": 3588.134765625,
+      "program": "GO-1685 (SH0ES)",
+      "sample_obsid": 152058280,
+      "sample_target": "N1559",
+      "sample_filter": "F090W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "CAT",
+      "productType": "SCIENCE",
+      "n_files": 1,
+      "total_mb": 2.6768550872802734,
+      "program": "GO-1685 (SH0ES)",
+      "sample_obsid": 152058280,
+      "sample_target": "N1559",
+      "sample_filter": "F090W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "I2D",
+      "productType": "SCIENCE",
+      "n_files": 33,
+      "total_mb": 4776.034240722656,
+      "program": "GO-1685 (SH0ES)",
+      "sample_obsid": 152058280,
+      "sample_target": "N1559",
+      "sample_filter": "F090W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "POOL",
+      "productType": "INFO",
+      "n_files": 33,
+      "total_mb": 12.69279670715332,
+      "program": "GO-1685 (SH0ES)",
+      "sample_obsid": 152058280,
+      "sample_target": "N1559",
+      "sample_filter": "F090W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "RATE",
+      "productType": "SCIENCE",
+      "n_files": 32,
+      "total_mb": 2562.626953125,
+      "program": "GO-1685 (SH0ES)",
+      "sample_obsid": 152058280,
+      "sample_target": "N1559",
+      "sample_filter": "F090W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "RATEINTS",
+      "productType": "SCIENCE",
+      "n_files": 32,
+      "total_mb": 2562.802734375,
+      "program": "GO-1685 (SH0ES)",
+      "sample_obsid": 152058280,
+      "sample_target": "N1559",
+      "sample_filter": "F090W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "SEGM",
+      "productType": "AUXILIARY",
+      "n_files": 1,
+      "total_mb": 164.7015380859375,
+      "program": "GO-1685 (SH0ES)",
+      "sample_obsid": 152058280,
+      "sample_target": "N1559",
+      "sample_filter": "F090W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "UNCAL",
+      "productType": "SCIENCE",
+      "n_files": 32,
+      "total_mb": 2305.810546875,
+      "program": "GO-1685 (SH0ES)",
+      "sample_obsid": 152058280,
+      "sample_target": "N1559",
+      "sample_filter": "F090W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": null,
+      "productType": "PREVIEW",
+      "n_files": 193,
+      "total_mb": 157.40773487091064,
+      "program": "GO-1685 (SH0ES)",
+      "sample_obsid": 152058280,
+      "sample_target": "N1559",
+      "sample_filter": "F090W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "ANNNN_CRF",
+      "productType": "SCIENCE",
+      "n_files": 9,
+      "total_mb": 1009.4595336914062,
+      "program": "GO-1995 (CCHP)",
+      "sample_obsid": 140242400,
+      "sample_target": "NGC4038",
+      "sample_filter": "CLEAR;F115W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "ASN",
+      "productType": "INFO",
+      "n_files": 10,
+      "total_mb": 0.01955413818359375,
+      "program": "GO-1995 (CCHP)",
+      "sample_obsid": 140242400,
+      "sample_target": "NGC4038",
+      "sample_filter": "CLEAR;F115W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "CAL",
+      "productType": "SCIENCE",
+      "n_files": 9,
+      "total_mb": 1009.13818359375,
+      "program": "GO-1995 (CCHP)",
+      "sample_obsid": 140242400,
+      "sample_target": "NGC4038",
+      "sample_filter": "CLEAR;F115W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "CAT",
+      "productType": "SCIENCE",
+      "n_files": 1,
+      "total_mb": 4.302247047424316,
+      "program": "GO-1995 (CCHP)",
+      "sample_obsid": 140242400,
+      "sample_target": "NGC4038",
+      "sample_filter": "CLEAR;F115W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "I2D",
+      "productType": "SCIENCE",
+      "n_files": 1,
+      "total_mb": 123.9971923828125,
+      "program": "GO-1995 (CCHP)",
+      "sample_obsid": 140242400,
+      "sample_target": "NGC4038",
+      "sample_filter": "CLEAR;F115W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "POOL",
+      "productType": "INFO",
+      "n_files": 10,
+      "total_mb": 5.170192718505859,
+      "program": "GO-1995 (CCHP)",
+      "sample_obsid": 140242400,
+      "sample_target": "NGC4038",
+      "sample_filter": "CLEAR;F115W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "RATE",
+      "productType": "SCIENCE",
+      "n_files": 9,
+      "total_mb": 720.714111328125,
+      "program": "GO-1995 (CCHP)",
+      "sample_obsid": 140242400,
+      "sample_target": "NGC4038",
+      "sample_filter": "CLEAR;F115W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "RATEINTS",
+      "productType": "SCIENCE",
+      "n_files": 9,
+      "total_mb": 720.7635498046875,
+      "program": "GO-1995 (CCHP)",
+      "sample_obsid": 140242400,
+      "sample_target": "NGC4038",
+      "sample_filter": "CLEAR;F115W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "SEGM",
+      "productType": "AUXILIARY",
+      "n_files": 1,
+      "total_mb": 17.8033447265625,
+      "program": "GO-1995 (CCHP)",
+      "sample_obsid": 140242400,
+      "sample_target": "NGC4038",
+      "sample_filter": "CLEAR;F115W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": "UNCAL",
+      "productType": "SCIENCE",
+      "n_files": 9,
+      "total_mb": 504.44549560546875,
+      "program": "GO-1995 (CCHP)",
+      "sample_obsid": 140242400,
+      "sample_target": "NGC4038",
+      "sample_filter": "CLEAR;F115W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    },
+    {
+      "productSubGroupDescription": null,
+      "productType": "PREVIEW",
+      "n_files": 46,
+      "total_mb": 27.965123176574707,
+      "program": "GO-1995 (CCHP)",
+      "sample_obsid": 140242400,
+      "sample_target": "NGC4038",
+      "sample_filter": "CLEAR;F115W",
+      "calib_level": 3,
+      "has_dolphot_or_ast_filename": false
+    }
+  ],
+  "mast_product_filename_ast_flag": false,
+  "local_ast_named_files": [],
+  "completeness_curve_fitted": false,
+  "completeness_curve_extrapolated_from_selected_stars": false,
+  "allowed_claim": "Catalogue-conditional Bayesian prior and luminosity-function sensitivity analysis.",
+  "disallowed_claims": [
+    "empirically completeness-corrected distances",
+    "selection-corrected population inference",
+    "host-selection debiasing",
+    "H0 inference"
+  ],
+  "ast_scope_note": "Published AST-derived summaries and maps exist for some fields; the checked catalogue deposits do not include the complete machine-readable injection/recovery package required for this reanalysis.",
+  "published_ast_derived_evidence_available": true,
+  "full_machine_readable_injection_recovery_records_available": false,
+  "full_host_selection_frame_available": false
+}

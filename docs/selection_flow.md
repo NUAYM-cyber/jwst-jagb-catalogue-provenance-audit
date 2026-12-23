@@ -1,0 +1,9 @@
+# Fixed target list and selection flow
+
+The audited GO-1685 JAGB subset in this release is the named five-galaxy set: NGC 4258 is the maser anchor, and NGC 1448, NGC 1559, NGC 5584, and NGC 5643 are SN Ia calibrator hosts. This is the analysis subset represented in the released GO-1685 catalogue audit, not a claim that it is the complete executed target list of the broader JWST GO-1685 program. The published program paper states that GO-1685 targets were selected from the 37-galaxy SH0ES host sample, favoring hosts rich in Cepheids and SNe Ia. The likelihood is conditional on the audited named subset.
+
+The independent CCHP GO-1995 catalogue is kept separate because it uses F115W with F356W or F444W and a different reduction. NGC 4258 is its geometric anchor. Seven SN Ia hosts form the primary CCHP set; NGC 3972, NGC 4038, and NGC 4424 are discussed in that release but excluded from its primary calibration sample. The count checks in `stage3/STAGE3_DATA_AUDIT.md` are rounding-consistency checks, not exact replications of the full photometry pipeline.
+
+The public records establish the broad GO-1685 targeting rationale and the executed named targets, but the checked records do not provide a complete candidate-level frame with eligibility, selection rank/score, rejected alternatives, and reasons for each host's inclusion or exclusion. The available information supports conditioning on the fixed target list; it does not identify a host-selection probability for a broader SN-host population.
+
+The D² prior is included only as a volume-limited mathematical benchmark. It does not remove selection of known SN Ia hosts or targeted-program selection. No host-selection probability `S_host(D)` is estimated. In `results/host_selection_summary.csv`, `selection_n` is the catalogue row count used in the audit, not the number of candidate hosts considered by the JWST program.

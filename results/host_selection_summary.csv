@@ -1,0 +1,17 @@
+release,galaxy,role,targeting_context,selection_n,analysis_status
+SH0ES GO-1685,NGC4258,geometric anchor,JWST GO-1685 targeted distance-ladder programme; host list conditioned upon,1050,primary
+SH0ES GO-1685,NGC1448,SN Ia calibrator host,JWST GO-1685 targeted distance-ladder programme; host list conditioned upon,816,primary
+SH0ES GO-1685,NGC1559,SN Ia calibrator host,JWST GO-1685 targeted distance-ladder programme; host list conditioned upon,5127,primary
+SH0ES GO-1685,NGC5584,SN Ia calibrator host,JWST GO-1685 targeted distance-ladder programme; host list conditioned upon,3154,primary
+SH0ES GO-1685,NGC5643,SN Ia calibrator host,JWST GO-1685 targeted distance-ladder programme; host list conditioned upon,1303,primary
+CCHP GO-1995,M101,primary host,JWST GO-1995 targeted CCHP distance-ladder programme; named list conditioned upon,1284,separate catalogue analysis
+CCHP GO-1995,NGC1365,primary host,JWST GO-1995 targeted CCHP distance-ladder programme; named list conditioned upon,1222,separate catalogue analysis
+CCHP GO-1995,NGC2442,primary host,JWST GO-1995 targeted CCHP distance-ladder programme; named list conditioned upon,928,separate catalogue analysis
+CCHP GO-1995,NGC3972,excluded in primary publication sample,JWST GO-1995 targeted CCHP distance-ladder programme; named list conditioned upon,828,external catalogue check
+CCHP GO-1995,NGC4038,excluded in primary publication sample,JWST GO-1995 targeted CCHP distance-ladder programme; named list conditioned upon,432,external catalogue check
+CCHP GO-1995,NGC4258,anchor,JWST GO-1995 targeted CCHP distance-ladder programme; named list conditioned upon,2900,separate catalogue analysis
+CCHP GO-1995,NGC4424,excluded in primary publication sample,JWST GO-1995 targeted CCHP distance-ladder programme; named list conditioned upon,382,external catalogue check
+CCHP GO-1995,NGC4536,primary host,JWST GO-1995 targeted CCHP distance-ladder programme; named list conditioned upon,2828,separate catalogue analysis
+CCHP GO-1995,NGC4639,primary host,JWST GO-1995 targeted CCHP distance-ladder programme; named list conditioned upon,1276,separate catalogue analysis
+CCHP GO-1995,NGC5643,primary host,JWST GO-1995 targeted CCHP distance-ladder programme; named list conditioned upon,1097,separate catalogue analysis
+CCHP GO-1995,NGC7250,primary host,JWST GO-1995 targeted CCHP distance-ladder programme; named list conditioned upon,855,separate catalogue analysis

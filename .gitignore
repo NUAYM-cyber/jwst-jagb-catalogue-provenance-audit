@@ -1,0 +1,8 @@
+.venv/
+.packages/
+__pycache__/
+*.py[cod]
+logs/*.tmp
+logs/*.log
+logs/*.txt
+.DS_Store
